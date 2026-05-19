@@ -1,5 +1,5 @@
 import { createSlice, createAsyncThunk, PayloadAction } from '@reduxjs/toolkit';
-import { Product, ProductsResponse, ProductsState } from '../../types';
+import {  ProductsResponse, ProductsState } from '../../types';
 
 const initialState: ProductsState = {
   products: [], categories: [], total: 0,

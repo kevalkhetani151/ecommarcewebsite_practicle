@@ -1,4 +1,4 @@
-import { useEffect, useRef } from 'react';
+import {  useRef } from 'react';
 import { useProducts } from '../hooks/useProducts';
 import { ProductCard } from '../components/common/ProductCard';
 import { Pagination } from '../components/common/Pagination';
